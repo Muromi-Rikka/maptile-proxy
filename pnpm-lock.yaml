@@ -190,13 +190,13 @@ importers:
         version: 3.1189.0
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@5.0.1)
+        version: 2.1.11(hono@5.0.2)
       canvas:
         specifier: ^3.2.5
         version: 3.2.5
       hono:
-        specifier: ^5.0.1
-        version: 5.0.1
+        specifier: ^5.0.2
+        version: 5.0.2
       nodom:
         specifier: ^2.4.0
         version: 2.4.0
@@ -1419,8 +1419,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@5.0.1:
-    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -2537,9 +2537,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/node-server@2.1.11(hono@5.0.1)':
+  '@hono/node-server@2.1.11(hono@5.0.2)':
     dependencies:
-      hono: 5.0.1
+      hono: 5.0.2
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -3408,7 +3408,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@5.0.1: {}
+  hono@5.0.2: {}
 
   hookified@1.15.1: {}
 
