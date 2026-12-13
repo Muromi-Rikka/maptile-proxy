@@ -3,9 +3,17 @@
   "type": "module",
   "version": "1.2.0",
   "packageManager": "pnpm@12.29.0",
-  "description": "A map tile proxy server",
-  "author": "",
+  "description": "Map tile proxy with GCJ-02 correction and layered LRU + S3 caching.",
+  "author": {
+    "name": "Rikka",
+    "email": "admin@rikka.cc",
+    "url": "https://github.com/Muromi-Rikka"
+  },
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muromi-Rikka/maptile-proxy.git"
+  },
   "main": "index.ts",
   "scripts": {
     "dev": "tsx watch --max-old-space-size=3072 --optimize-for-size --env-file .env.local src/index.ts",

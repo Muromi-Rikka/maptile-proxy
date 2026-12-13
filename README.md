@@ -2,6 +2,8 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="Maptile Proxy — WGS84→GCJ-02 坐标纠偏 + 多级缓存代理">
 </p>
 
+**Maptile Proxy** 是一个地图瓦片代理：把 WGS84 请求换算成 GCJ-02 坐标，按 LRU → S3 的多级缓存命中瓦片，未命中时回源上游地图服务并写回缓存。
+
 ## Quick Start
 
 ```bash
@@ -141,4 +143,8 @@ src/
 
 ## License
 
-[ISC](LICENSE)
+Apache-2.0 — 详见 [LICENSE](LICENSE)。
+
+## Links
+
+- [Issues](https://github.com/Muromi-Rikka/maptile-proxy/issues)
